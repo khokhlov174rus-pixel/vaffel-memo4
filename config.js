@@ -10,8 +10,8 @@ window.GAME_CONFIG = {
     // Настройки игры
     game: {
         title: "Собери все пары и получи подарок!",
-        winMessage: "Поздравляем с победой!<br>Дарим скидку 10% по промокоду {PROMO_CODE}.",
-        promoCode: "GAME",
+        winMessage: "Поздравляем с победой!<br>Дарим подарок: вафля "Шоколадный банан стандарт" по промокоду {PROMO_CODE}.",
+        promoCode: "ТЕПЛО",
         restartButtonText: "Играть заново"
     },
     
